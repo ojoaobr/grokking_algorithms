@@ -1,0 +1,7 @@
+# Arquivos de rascunho para testar código (dotnet run rascunho.cs)
+rascunho*.cs
+bin/
+obj/
+.vs/
+.vscode/
+.DS_Store
