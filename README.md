@@ -30,7 +30,7 @@ Os arquivos `rascunho*.cs` estão no `.gitignore`.
 - [ ] [Árvores](estruturas-de-dados/arvores.md) (2ª ed.)
 
 ### Algoritmos
-- [ ] [Busca binária](algoritmos/busca/busca-binaria.md) (cap. 1)
+- [x] [Busca binária](algoritmos/busca/busca-binaria.md) (cap. 1)
 - [ ] [Selection sort](algoritmos/ordenacao/selection-sort.md) (cap. 2)
 - [ ] [Recursão](algoritmos/recursao.md) (cap. 3)
 - [ ] [Dividir para conquistar e quicksort](algoritmos/ordenacao/quicksort.md) (cap. 4)
